@@ -1,0 +1,71 @@
+PRIVATE LICENSE
+
+Copyright (c) 2026 Ihya' Nashirudin Abrar
+All Rights Reserved.
+
+================================================================================
+CATETIN — APLIKASI PENCATATAN KEUANGAN PRIBADI
+================================================================================
+
+PEMBERITAHUAN HAK CIPTA
+
+Perangkat lunak ini, termasuk seluruh kode sumber, desain, aset, dan dokumentasi
+yang terkandung di dalamnya ("Perangkat Lunak"), adalah milik eksklusif dari:
+
+    Ihya' Nashirudin Abrar
+    Email: ihyakpati1144@gmail.com
+
+KETENTUAN PENGGUNAAN
+
+1. PENGGUNAAN PRIBADI
+   Perangkat Lunak ini dibuat semata-mata untuk keperluan pribadi pengembang.
+   Tidak ada izin yang diberikan kepada pihak lain untuk menggunakan, menyalin,
+   memodifikasi, menggabungkan, menerbitkan, mendistribusikan, mensublisensikan,
+   atau menjual salinan Perangkat Lunak ini.
+
+2. LARANGAN
+   Dilarang keras untuk:
+   a. Mendistribusikan atau menyebarluaskan Perangkat Lunak ini dalam bentuk
+      apapun, baik secara gratis maupun komersial.
+   b. Menggunakan Perangkat Lunak ini untuk tujuan komersial.
+   c. Mengklaim kepemilikan atas Perangkat Lunak ini atau bagian darinya.
+   d. Menghapus atau mengubah pemberitahuan hak cipta ini.
+   e. Menggunakan nama pengembang untuk mempromosikan produk turunan tanpa
+      izin tertulis.
+
+3. KODE SUMBER
+   Kode sumber yang tersedia di repositori ini hanya untuk tujuan referensi
+   dan transparansi. Ketersediaan kode sumber tidak memberikan hak apapun
+   untuk menggunakannya di luar ketentuan lisensi ini.
+
+4. TEKNOLOGI PIHAK KETIGA
+   Perangkat Lunak ini menggunakan beberapa pustaka open-source yang memiliki
+   lisensi masing-masing:
+   - React (MIT License)
+   - Vite (MIT License)
+   - Zustand (MIT License)
+   - Capacitor (MIT License)
+   - Tesseract.js (Apache 2.0 License)
+   - Recharts (MIT License)
+   - Lucide React (ISC License)
+   - Tailwind CSS (MIT License)
+
+   Penggunaan pustaka-pustaka tersebut tunduk pada lisensi masing-masing.
+
+5. TIDAK ADA GARANSI
+   PERANGKAT LUNAK INI DISEDIAKAN "SEBAGAIMANA ADANYA" TANPA GARANSI APAPUN,
+   BAIK TERSURAT MAUPUN TERSIRAT, TERMASUK NAMUN TIDAK TERBATAS PADA GARANSI
+   KELAYAKAN JUAL, KESESUAIAN UNTUK TUJUAN TERTENTU, DAN NON-PELANGGARAN.
+
+6. BATASAN TANGGUNG JAWAB
+   DALAM KEADAAN APAPUN, PENGEMBANG TIDAK BERTANGGUNG JAWAB ATAS KERUSAKAN
+   LANGSUNG, TIDAK LANGSUNG, INSIDENTAL, KHUSUS, ATAU KONSEKUENSIAL YANG
+   TIMBUL DARI PENGGUNAAN ATAU KETIDAKMAMPUAN MENGGUNAKAN PERANGKAT LUNAK INI.
+
+7. KONTAK
+   Untuk pertanyaan mengenai lisensi ini atau izin penggunaan khusus, hubungi:
+   ihyakpati1144@gmail.com
+
+================================================================================
+Dibangun dengan Vibe Coding — Proyek Pribadi 2026
+================================================================================
